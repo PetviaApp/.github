@@ -1,6 +1,6 @@
 # Contributing
 
-Petvia is a proprietary product of Kogut Studios. External contributions are not accepted at this time.
+Waypoint is a proprietary product of Kogut Studios. External contributions are not accepted at this time.
 
 ## For the team
 
