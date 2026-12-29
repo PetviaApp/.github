@@ -17,6 +17,7 @@ Waypoint is a Kogut Studios product.
 | `CONTRIBUTING.md` | How work reaches `main` |
 | `SECURITY.md` | How to report a vulnerability |
 | `LICENSE` | All rights reserved |
+| `scripts/install-hooks.sh` | Run once per clone: it switches on the pre-push hook, which runs `scripts/check.sh` before every push |
 | `scripts/check.sh` | The checks to run before a push; CI runs the same script |
 
 This repository is public. It holds no product details beyond what the profile says, no secrets and no contact data.
