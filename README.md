@@ -7,6 +7,7 @@ Petvia is a Kogut Studios product.
 | Path | What it is |
 |---|---|
 | `profile/README.md` | The organisation profile shown to everyone |
+| `profile/assets/` | The mark shown in the profile, copied from the brand kit in the `docs` repository. The `PLACEHOLDER_` prefix stays until a hand-finished final replaces the file |
 | `.github/ISSUE_TEMPLATE/` | The issue forms every repository uses unless it brings its own: epic, task, bug, research, decision |
 | `.github/PULL_REQUEST_TEMPLATE.md` | The pull request template with the Definition of Done checklist |
 | `CONTRIBUTING.md` | How work reaches `main` |
