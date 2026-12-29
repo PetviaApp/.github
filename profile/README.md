@@ -1,11 +1,8 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/PetviaApp/.github/main/profile/assets/PLACEHOLDER_waypoint-mark-primary-fullcolour.svg" width="96" alt="The Waypoint mark: a paw print whose large pad is a navigation arrow" />
+  <img src="https://raw.githubusercontent.com/WaypointPets/.github/main/profile/assets/PLACEHOLDER_waypoint-banner-organisation.png" alt="waypoint: pet records and border-ready travel. A Kogut Studios product." width="100%" />
 </p>
 
-<h1 align="center">Waypoint</h1>
-
 <p align="center">
-  <b>Pet records and border-ready travel.</b><br/>
   Ветпаспорт у телефоні і план поїздки без сюрпризів на кордоні<br/>
   Książeczka zdrowia pupila i podróże bez niespodzianek na granicy
 </p>
