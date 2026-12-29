@@ -1,6 +1,6 @@
 # Security policy
 
-Petvia keeps its users' data on their own devices, and takes reports about its apps, its website and its rule-pack delivery seriously.
+Waypoint keeps its users' data on their own devices, and takes reports about its apps, its website and its rule-pack delivery seriously.
 
 ## Reporting a vulnerability
 
@@ -12,12 +12,12 @@ Report it privately through GitHub: open [a new security advisory](https://githu
 
 ## What is in scope
 
-- The Petvia apps for iOS and Android.
-- The Petvia website.
+- The Waypoint apps for iOS and Android.
+- The Waypoint website.
 - The delivery of rule packs to the apps, including their signatures.
 
 Thank you for reporting responsibly.
 
 ---
 
-Petvia is a Kogut Studios product.
+Waypoint is a Kogut Studios product.

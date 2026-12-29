@@ -1,8 +1,8 @@
 # .github
 
-**The public profile of the Petvia organisation and the community files shared by all of its repositories.**
+**The public profile of the Waypoint organisation and the community files shared by all of its repositories.**
 
-Petvia is a Kogut Studios product.
+Waypoint is a Kogut Studios product.
 
 | Path | What it is |
 |---|---|
