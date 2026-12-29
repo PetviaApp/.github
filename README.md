@@ -1,1 +1,23 @@
 # .github
+
+**The public profile of the Petvia organisation and the community files shared by all of its repositories.**
+
+Petvia is a Kogut Studios product.
+
+| Path | What it is |
+|---|---|
+| `profile/README.md` | The organisation profile shown to everyone |
+| `.github/ISSUE_TEMPLATE/` | The issue forms every repository uses unless it brings its own: epic, task, bug, research, decision |
+| `.github/PULL_REQUEST_TEMPLATE.md` | The pull request template with the Definition of Done checklist |
+| `CONTRIBUTING.md` | How work reaches `main` |
+| `SECURITY.md` | How to report a vulnerability |
+| `LICENSE` | All rights reserved |
+| `scripts/check.sh` | The checks to run before a push; CI runs the same script |
+
+This repository is public. It holds no product details beyond what the profile says, no secrets and no contact data.
+
+A repository that needs a form of its own adds it under its own `.github/ISSUE_TEMPLATE/`; that repository then shows only its own forms, so it copies the shared ones it still wants.
+
+---
+
+© 2026 Andrii Kohut / Kogut Studios. All rights reserved. See [LICENSE](LICENSE).
