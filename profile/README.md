@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/PetviaApp/.github/main/profile/assets/PLACEHOLDER_petvia-mark-primary-fullcolour.svg" width="96" alt="The Petvia mark: a paw print whose large pad is a navigation arrow" />
+</p>
+
 <h1 align="center">Petvia</h1>
 
 <p align="center">
